@@ -10,11 +10,12 @@ export const classOverrides = {
   '2026-10-23': { start: '18:00', end: '20:00' },
   '2026-11-06': { start: '18:00', end: '20:00' },
   '2026-12-04': { start: '18:00', end: '20:00' },
+  '2026-12-25': { cancelled: true },
+  '2027-01-01': { cancelled: true },
   '2027-03-26': { start: '18:00', end: '20:00' },
   '2027-06-25': { start: '18:00', end: '20:00' },
   '2027-10-01': { start: '18:00', end: '20:00' },
 
-  // Examples only — uncomment and change the date/details when confirmed:
-  // '2026-12-25': { cancelled: true, message: 'No training this Friday.' },
+  // Example only — uncomment and change the date/details when confirmed:
   // '2026-12-18': { start: '18:30', end: '20:30', message: 'Earlier training this week.' }
 }

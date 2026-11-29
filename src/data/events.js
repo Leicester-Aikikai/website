@@ -1,6 +1,63 @@
 // /src/data/events.js
 
+const ukaCourse2027 = {
+  type: 'course',
+  image: '/img/united-kingdom-aikikai-UKA-logo.png',
+  imageAlt: 'United Kingdom Aikikai (UKA) logo',
+  location: {
+    name: 'Ren Shin Kan Dojo',
+    address: '7 Peckingham Street, Halesowen, B63 3AW'
+  },
+  time: {
+    start: '11:00',
+    end: '16:00'
+  },
+  price: '£20 adults, £15 concessions'
+};
+
 export const events = [
+  {
+    ...ukaCourse2027,
+    date: '30.01.2027',
+    title: 'UKA course in January hosted at Ren Shin Kan Dojo',
+    description: 'Train with Mark Perrins, Michael Smith, Jake Marklew and Philip Smith at Ren Shin Kan Dojo in Halesowen on Saturday 30 January 2027.',
+    id: 'event-2027-01-30',
+    instructors: ['Mark Perrins', 'Michael Smith', 'Jake Marklew', 'Philip Smith']
+  },
+  {
+    ...ukaCourse2027,
+    date: '24.04.2027',
+    title: 'UKA course in April hosted at Ren Shin Kan Dojo',
+    description: 'Train with Michael Howson, Robyn Philips, Michael Smith and Philip Smith at Ren Shin Kan Dojo in Halesowen on Saturday 24 April 2027.',
+    id: 'event-2027-04-24',
+    instructors: ['Michael Howson', 'Robyn Philips', 'Michael Smith', 'Philip Smith']
+  },
+  {
+    ...ukaCourse2027,
+    date: '10.07.2027',
+    title: 'UKA course in July hosted at Ren Shin Kan Dojo',
+    description: 'Train with Antonis Pavlakis, Jake Marklew, Mark Perrins and Philip Smith at Ren Shin Kan Dojo in Halesowen on Saturday 10 July 2027.',
+    id: 'event-2027-07-10',
+    instructors: [
+      { name: 'Antonis Pavlakis', profile: '/instructors/antonis-pavlakis' },
+      'Jake Marklew',
+      'Mark Perrins',
+      'Philip Smith'
+    ]
+  },
+  {
+    ...ukaCourse2027,
+    date: '18.09.2027',
+    title: 'UKA course in September hosted at Ren Shin Kan Dojo',
+    description: 'Train with Michael Smith, Antonis Pavlakis, Michael Howson and Philip Smith at Ren Shin Kan Dojo in Halesowen on Saturday 18 September 2027.',
+    id: 'event-2027-09-18',
+    instructors: [
+      'Michael Smith',
+      { name: 'Antonis Pavlakis', profile: '/instructors/antonis-pavlakis' },
+      'Michael Howson',
+      'Philip Smith'
+    ]
+  },
   {
     date: '13.12.2026',
     title: 'Byakko-Kan Annual Course',
