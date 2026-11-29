@@ -1,18 +1,22 @@
 import { weeklyClass, classOverrides } from '../data/classes.js'
 import { londonDateIso, eventDateTime } from './events.js'
 
-function sessionForDate(date, overrides, schedule, now) {
+export function classDetailsForDate(date, overrides = classOverrides, schedule = weeklyClass) {
   const override = overrides[date] || {}
   const start = override.start || schedule.start
   const end = override.end || schedule.end
   const cancelled = override.cancelled === true
+  return { date, start, end, cancelled, changed: start !== schedule.start || end !== schedule.end, message: override.message || '' }
+}
+
+function sessionForDate(date, overrides, schedule, now) {
+  const session = classDetailsForDate(date, overrides, schedule)
   const [year, month, day] = date.split('-')
   const event = { date: `${day}.${month}.${year}` }
-  const startsAt = new Date(eventDateTime(event, start)).getTime()
+  const startsAt = new Date(eventDateTime(event, session.start)).getTime()
   // Keep a cancellation visible until the regular class would have finished.
-  const endsAt = new Date(eventDateTime(event, cancelled ? schedule.end : end)).getTime()
-  return { date, start, end, cancelled, changed: start !== schedule.start || end !== schedule.end,
-    message: override.message || '', inProgress: !cancelled && now.getTime() >= startsAt && now.getTime() < endsAt, endsAt }
+  const endsAt = new Date(eventDateTime(event, session.cancelled ? schedule.end : session.end)).getTime()
+  return { ...session, inProgress: !session.cancelled && now.getTime() >= startsAt && now.getTime() < endsAt, endsAt }
 }
 
 export function getNextClass(now = new Date(), overrides = classOverrides, schedule = weeklyClass) {
