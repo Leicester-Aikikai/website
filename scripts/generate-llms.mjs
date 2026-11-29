@@ -30,6 +30,7 @@ const content = [
   ...[...events].sort((a,b) => eventDateIso(b.date).localeCompare(eventDateIso(a.date))).flatMap(event => [
     `### ${event.title}`, `URL: ${SITE_URL}${getEventUrl(event)}`, `Date: ${eventDateIso(event.date)}. Time: ${event.time.start}–${event.time.end} (Europe/London).`,
     `Venue: ${event.location.name}, ${event.location.address}.`, event.description,
+    event.host ? `Hosted by: ${event.host.name}. ${event.host.url}` : '',
     `Instructors: ${instructorNames(event).join('; ')}.`, event.price ? `Published price information: ${event.price}` : ''
   ]),
   '## Blog articles — original publication context',
