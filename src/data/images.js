@@ -207,13 +207,13 @@ export const images = {
     "socialWidth": 1125,
     "socialHeight": 490
   },
-  "/img/byakko-kan-annual-course-december-2026.jpg": {
-    "src": "/img/optimised/byakko-kan-annual-course-december-2026-3bc0f6728a-960.webp",
-    "srcset": "/img/optimised/byakko-kan-annual-course-december-2026-3bc0f6728a-320.webp 320w, /img/optimised/byakko-kan-annual-course-december-2026-3bc0f6728a-640.webp 640w, /img/optimised/byakko-kan-annual-course-december-2026-3bc0f6728a-960.webp 960w",
-    "width": 960,
-    "height": 720,
-    "social": "/img/optimised/byakko-kan-annual-course-december-2026-3bc0f6728a-social.jpg",
-    "socialWidth": 960,
-    "socialHeight": 720
+  "/img/leicester-aikikai-melton-mowbray-annual-aikido-course-2026.jpeg": {
+    "src": "/img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-1086.webp",
+    "srcset": "/img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-320.webp 320w, /img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-640.webp 640w, /img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-960.webp 960w, /img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-1086.webp 1086w",
+    "width": 1086,
+    "height": 1448,
+    "social": "/img/optimised/leicester-aikikai-melton-mowbray-annual-aikido-course-2026-ce4f86f4b4-social.jpg",
+    "socialWidth": 900,
+    "socialHeight": 1200
   }
 }
