@@ -7,8 +7,8 @@ export const events = [
     description: 'The Byakko-Kan Annual Course, hosted by Yoshinkan Aikido Melton Mowbray, with instructors Naoko Suzuki, Terry Mickowski and Antonis Pavlakis. Join the course in Melton Mowbray on Sunday 13 December 2026, from 10:30 to 13:30. Cost: £15.00.',
     type: 'course',
     id: 'event-2026-12-13',
-    image: '/img/byakko-kan-annual-course-december-2026.jpg',
-    imageAlt: 'Red Japanese maple leaves surrounding a stone lantern in a Japanese garden',
+    image: '/img/leicester-aikikai-melton-mowbray-annual-aikido-course-2026.jpeg',
+    imageAlt: 'Poster for the Byakko-Kan Annual Course in Melton Mowbray on 13 December 2026. All associations welcome.',
     host: {
       name: 'Yoshinkan Aikido Melton Mowbray',
       url: 'https://www.facebook.com/profile.php?id=100063530262664'
