@@ -1,5 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue'
+import { externalEvents } from '../data/events.js'
 import { getCalendarMonth } from '../utils/calendar.js'
 import { formatTime, londonDateIso } from '../utils/events.js'
 
@@ -8,7 +9,8 @@ const monthFormatter = new Intl.DateTimeFormat('en-GB', { month: 'long', year: '
 const dateFormatter = new Intl.DateTimeFormat('en-GB', { dateStyle: 'full', timeZone: 'UTC' })
 const today = ref(londonDateIso())
 const month = ref(firstOfMonth(today.value))
-const days = computed(() => getCalendarMonth(month.value))
+const showExternal = ref(true)
+const days = computed(() => getCalendarMonth(month.value, { external: showExternal.value ? externalEvents : [] }))
 const firstColumn = computed(() => (days.value[0].weekday + 6) % 7)
 
 function firstOfMonth(date) {
@@ -39,6 +41,10 @@ function showToday() {
         </button>
       </div>
     </div>
+    <label class="calendar-filter">
+      <input v-model="showExternal" type="checkbox">
+      Show external events
+    </label>
     <div class="calendar-weekdays" aria-hidden="true">
       <span v-for="name in weekdays" :key="name">{{ name }}</span>
     </div>
@@ -50,13 +56,20 @@ function showToday() {
           <span class="day-number" aria-hidden="true">{{ day.number }}</span>
         </time>
         <ul v-if="day.entries.length" class="calendar-entries list-unstyled">
-          <li v-for="entry in day.entries" :key="entry.to" class="calendar-entry"
+          <li v-for="entry in day.entries" :key="entry.id || entry.to" class="calendar-entry"
             :class="[entry.kind, { 'changed-time': entry.changed && !entry.cancelled }]">
-            <router-link :to="entry.to">{{ entry.title }}</router-link>
+            <template v-if="entry.kind === 'external'">
+              <small>External event</small>
+              <a v-if="entry.url" :href="entry.url">{{ entry.title }}</a>
+              <strong v-else>{{ entry.title }}</strong>
+              <span v-if="entry.provisional">To be confirmed (TBC)</span>
+              <span v-if="entry.venue">{{ entry.venue }}</span>
+            </template>
+            <router-link v-else :to="entry.to">{{ entry.title }}</router-link>
             <strong v-if="entry.cancelled" class="cancelled">Cancelled</strong>
             <template v-else>
               <strong v-if="entry.changed" class="time-label">Changed time</strong>
-              <span>{{ formatTime(entry.start) }} – {{ formatTime(entry.end) }}</span>
+              <span v-if="entry.start && entry.end">{{ formatTime(entry.start) }} – {{ formatTime(entry.end) }}</span>
             </template>
             <span v-if="entry.message">{{ entry.message }}</span>
           </li>
@@ -71,6 +84,8 @@ function showToday() {
 .calendar-toolbar { justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .calendar-toolbar h2 { margin: 0; }
 .calendar-controls .btn { padding-inline: .85rem; }
+.calendar-filter { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; margin-bottom: .75rem; cursor: pointer; }
+.calendar-filter input { width: 1.15rem; height: 1.15rem; accent-color: var(--accent); }
 .calendar-weekdays, .empty-day { display: none; }
 .calendar-days, .calendar-entries { margin: 0; }
 .calendar-day:not(.empty-day) { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); }
@@ -82,6 +97,8 @@ function showToday() {
 .calendar-entries { display: grid; align-content: start; gap: .45rem; }
 .calendar-entry { padding: .5rem .65rem; border-left: 3px solid var(--line); background: var(--warm); line-height: 1.4; overflow-wrap: anywhere; }
 .calendar-entry.course { border-color: var(--accent); background: var(--accent-soft); }
+.calendar-entry.external { border-color: #587257; background: #edf3ec; }
+.calendar-entry.external small { display: block; margin-bottom: .2rem; color: #344c33; }
 .calendar-entry.changed-time { border-color: #995400; background: #ffe3a3; }
 .calendar-entry a { font-weight: 650; color: var(--ink); }
 .calendar-entry.course a { color: var(--accent-hover); }

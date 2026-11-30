@@ -1,5 +1,35 @@
 // /src/data/events.js
 
+export const externalEvents = [
+  {
+    id: 'uka-winter-school-2027',
+    title: 'UKA Winter School',
+    startDate: '2027-02-27',
+    endDate: '2027-02-28',
+    provisional: true
+  },
+  {
+    id: 'british-birankai-horii-2027',
+    title: 'British Birankai Horii Sensei Course',
+    startDate: '2027-04-01',
+    endDate: '2027-04-04',
+    venue: 'Sport Wales National Centre, Cardiff',
+    url: 'https://cocksmoorsaikido.com/event/british-birankai-horii-sensei-course/'
+  },
+  {
+    id: 'jac-april-seminar-2027',
+    title: 'Joint Aikikai Council April 2027 Seminar',
+    startDate: '2027-04-17',
+    endDate: '2027-04-18',
+    venue: 'Leigh Leisure Centre, Leigh Sports Village',
+    url: 'https://www.eventbrite.co.uk/e/joint-aikikai-council-april-2027-seminar-tickets-1486356756069?aff=oddtdtcreator',
+    dailyTimes: {
+      '2027-04-17': { start: '13:00', end: '16:00' },
+      '2027-04-18': { start: '10:00', end: '13:00' }
+    }
+  }
+];
+
 const ukaCourse2027 = {
   type: 'course',
   image: '/img/united-kingdom-aikikai-UKA-logo.png',
