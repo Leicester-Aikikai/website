@@ -32,7 +32,7 @@ export const routeMetadata = {
   },
   "/events": {
     "title": "Aikido Events & Courses :: Leicester Aikikai Dojo",
-    "description": "Browse upcoming and past aikido courses at Leicester Aikikai, or see courses and Friday classes together in the monthly calendar.",
+    "description": "Browse Leicester Aikikai courses and past events, or use the monthly calendar to see Friday classes and external aikido seminars.",
     "keywords": "aikido events Leicester, aikido courses, aikido seminars, martial arts events, aikido training Leicester",
     "image": "https://leicesteraikikai.com/img/antonis-pavlakis-with-iain-cooper.webp"
   },

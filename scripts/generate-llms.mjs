@@ -2,7 +2,7 @@
 import { writeFileSync } from 'node:fs'
 import { club, beginnerFaqs } from '../src/data/club.js'
 import { classOverrides } from '../src/data/classes.js'
-import { events } from '../src/data/events.js'
+import { events, externalEvents } from '../src/data/events.js'
 import { blogPosts, getBlogPostUrl, getBlogAuthor } from '../src/data/blog.js'
 import { getEventUrl, eventDateIso, instructorNames } from '../src/utils/events.js'
 import { SITE_URL } from '../src/utils/seo.js'
@@ -32,6 +32,12 @@ const content = [
     `Venue: ${event.location.name}, ${event.location.address}.`, event.description,
     event.host ? `Hosted by: ${event.host.name}. ${event.host.url}` : '',
     `Instructors: ${instructorNames(event).join('; ')}.`, event.price ? `Published price information: ${event.price}` : ''
+  ]),
+  '## External calendar events',
+  ...externalEvents.flatMap(event => [
+    `### ${event.title}`,
+    `${event.startDate} to ${event.endDate}${event.provisional ? ' (TBC)' : ''}.`,
+    event.venue, event.url
   ]),
   '## Blog articles — original publication context',
   ...blogPosts.flatMap(post => [
