@@ -2,6 +2,30 @@
 
 export const externalEvents = [
   {
+    id: 'cambridge-philip-smith-2027',
+    title: 'Cambridge Aiki Dojo course with Philip Smith',
+    startDate: '2027-01-09',
+    endDate: '2027-01-09',
+    venue: 'Cambridge University Sports Centre, CB3 0AS',
+    url: 'https://www.facebook.com/events/1661769522016374/',
+    dailyTimes: {
+      '2027-01-09': { start: '10:30', end: '16:00' }
+    },
+    message: '£25, or £20 for Cambridge Aiki Dojo members and concessions.'
+  },
+  {
+    id: 'sotenjuku-cathy-okada-2027',
+    title: 'Sotenjuku course with Cathy Okada of Gyodokan',
+    startDate: '2027-01-17',
+    endDate: '2027-01-17',
+    venue: 'Egham Band Hall, Waspe Farm Car Park, Egham, TW20 9LN',
+    url: 'https://www.facebook.com/100089685733160/posts/first-date-for-the-new-year-jan-17th-gyodokans-cathy-okada-sensei-will-be-guest-/1138750412457806/',
+    dailyTimes: {
+      '2027-01-17': { start: '10:00', end: '14:40' }
+    },
+    message: '£10, cash only. All grades and associations welcome.'
+  },
+  {
     id: 'uka-winter-school-2027',
     title: 'UKA Winter School',
     startDate: '2027-02-27',
