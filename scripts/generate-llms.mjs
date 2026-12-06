@@ -1,6 +1,6 @@
 // Generated content companion; keep the curated public/llms.txt overview in sync too.
 import { writeFileSync } from 'node:fs'
-import { club, beginnerFaqs } from '../src/data/club.js'
+import { club, instructors, beginnerFaqs } from '../src/data/club.js'
 import { classOverrides } from '../src/data/classes.js'
 import { events, externalEvents } from '../src/data/events.js'
 import { blogPosts, getBlogPostUrl, getBlogAuthor } from '../src/data/blog.js'
@@ -22,7 +22,8 @@ const content = [
   `Contact: ${SITE_URL}/contact. Sending an enquiry does not reserve a class place. The form requires Netlify Forms to be enabled on the deployed site.`,
   '## Club',
   `Founded ${club.established}. Chief instructor and founder: ${club.instructor.name}, ${club.instructor.qualification}. United Kingdom Aikikai affiliation.`,
-  '### Current instructor qualifications and certifications',
+  ...instructors.map(instructor => `- ${instructor.name}, ${instructor.role}`),
+  `### ${club.instructor.name} — qualifications and certifications`,
   ...club.instructor.credentials.map(credential => `- ${credential.title} (${credential.year})`),
   '## Beginner questions', ...beginnerFaqs.flatMap(faq => [`### ${faq.question}`, faq.answer]),
   '## Page directory', ...getPages().map(page => `- [${page.meta.title}](${SITE_URL}${page.path}): ${page.meta.description}`),

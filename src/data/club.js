@@ -1,3 +1,5 @@
+export const antoniosTeachingQualifications = 'In 2018, he was awarded the Fukushidoin teaching title. He can now grade his students up to and including 1st kyu. In 2023, he passed his 4th Dan (Yondan) examination.'
+
 // Practical information verified against the existing site and the UKA directory.
 // See docs/website-modernisation.md for sources and unresolved age eligibility.
 export const club = {
@@ -25,6 +27,12 @@ export const club = {
   clothing: 'Wear loose-fitting exercise clothes that cover your knees. Avoid shorts, as practice includes kneeling.',
   instructor: {
     name: 'Antonios Pavlakis',
+    role: 'Chief instructor and founder',
+    bio: [
+      'Antonios, also known as Antonis, began training in 1997 at De Montfort University Aikido Club under Dave Lenton sensei.',
+      'He qualified as a coach in 2009 and became an assistant instructor at DMU before founding Leicester Aikikai in May 2013.',
+      antoniosTeachingQualifications
+    ],
     profile: '/instructors/antonis-pavlakis',
     qualification: '4th Dan · Fukushidoin',
     image: '/img/leicester-aikikai-antonios-pavlakis-2016.jpg',
@@ -46,6 +54,11 @@ export const club = {
     { label: 'TikTok', url: 'https://www.tiktok.com/@leicesteraikikai' }
   ]
 }
+
+export const instructors = [
+  club.instructor,
+  { name: 'Michael Smith', role: 'Instructor', bio: ['Biography to follow.'] }
+]
 
 export const navigation = [
   { label: 'Home', path: '/' },

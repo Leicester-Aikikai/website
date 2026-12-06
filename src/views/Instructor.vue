@@ -101,7 +101,7 @@
 <script>
 import ResponsiveImage from '../components/ResponsiveImage.vue'
 import { getPage } from '../utils/pages.js'
-import { club } from '../data/club.js'
+import { antoniosTeachingQualifications, club } from '../data/club.js'
 import FirstClassCta from '../components/FirstClassCta.vue'
 import { setMeta, setJsonLd, SITE_URL } from '../utils/seo.js'
 
@@ -131,8 +131,7 @@ export default {
               <strong>Teaching Career:</strong> After qualifying as a coach in 2009,
               Antonis became an assistant instructor at DMU Aikido Club. In May 2013, he established Leicester Aikikai dojo
               (レスター 合気道 道場) with a vision to create an inclusive training environment welcoming practitioners of all levels.
-              In 2018, he was awarded the Fukushidoin teaching title, allowing him to grade students up to 1st kyu.
-              In 2023, he successfully passed his Yondan (4th dan) grading examination.
+              ${antoniosTeachingQualifications}
             </p>
 
             <p class="mb-0">

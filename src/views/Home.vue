@@ -107,7 +107,7 @@ const benefits = [
     <section id="the-instructor" class="section-space dark-section">
       <div class="container split-layout instructor-feature">
         <ResponsiveImage src="/img/instructor-800.webp" alt="Antonios Pavlakis, Leicester Aikikai’s chief instructor" />
-        <div><p class="eyebrow">Meet your instructor</p><h2>{{ club.instructor.name }}</h2><p class="qualification">{{ club.instructor.qualification }}</p><p>Founder and chief instructor of Leicester Aikikai, Antonios began aikido in 1997 and established the club in May 2013. His teaching brings together long-standing practice and a welcoming approach to learning.</p><router-link :to="club.instructor.profile" class="text-link">Meet our instructor <span aria-hidden="true">↗</span></router-link></div>
+        <div><p class="eyebrow">{{ club.instructor.role }}</p><h2>{{ club.instructor.name }}</h2><p class="qualification">{{ club.instructor.qualification }}</p><p>Founder and chief instructor of Leicester Aikikai, Antonios began aikido in 1997 and established the club in May 2013. His teaching brings together long-standing practice and a welcoming approach to learning.</p><router-link to="/about#instructors" class="text-link">Meet our instructors <span aria-hidden="true">↗</span></router-link></div>
       </div>
     </section>
 

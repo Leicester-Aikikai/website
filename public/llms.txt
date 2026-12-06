@@ -21,6 +21,7 @@ Separate annual UK Aikikai membership: adult £35, concession £27, under 18 £2
 ## Club and community
 
 - [About Us](https://leicesteraikikai.com/about): club history, teaching approach and affiliation with United Kingdom Aikikai (UKA), part of the Joint Aikikai Council (JAC).
+- [Our instructors](https://leicesteraikikai.com/about#instructors) lists chief instructor Antonios Pavlakis and instructor Michael Smith.
 - [Antonios Pavlakis](https://leicesteraikikai.com/instructors/antonis-pavlakis): founder and chief instructor; started aikido in 1997. Current qualifications and certifications: 4th Dan (Yondan) (2023), Fukushidoin teaching qualification (2018), JAC Coaching Level 3 (2022), DBS (Enhanced) (2026).
 - [Events](https://leicesteraikikai.com/events): the list shows upcoming courses and a past-event archive. The monthly calendar also shows Friday classes, changed hours, cancellations and external events. Visitors can show or hide external events. Individual club event URLs follow /events/YYYY-MM-DD/event-slug.
 - [Blog](https://leicesteraikikai.com/blog): dojo notes and articles; individual URLs remain /blog/YYYY-MM-DD/post-slug.
@@ -49,4 +50,4 @@ Sitemap: https://leicesteraikikai.com/sitemap.xml
 Robots: https://leicesteraikikai.com/robots.txt
 Legacy home anchors /#our-journey, /#location, /#costs, /#faq and /#the-instructor remain available.
 
-Last updated: 19 October 2026.
+Last updated: 6 December 2026.
