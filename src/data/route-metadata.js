@@ -12,7 +12,7 @@ export const routeMetadata = {
   },
   "/about": {
     "title": "About Leicester Aikikai | Traditional Aikido Since 2013",
-    "description": "Meet Leicester Aikikai, founded in May 2013, and chief instructor Antonios Pavlakis, 4th Dan Fukushidoin. Learn about our history and UKA affiliation.",
+    "description": "Meet chief instructor Antonios Pavlakis and instructor Michael Smith. Learn about Leicester Aikikai’s history and its affiliation with United Kingdom Aikikai.",
     "label": "About Us"
   },
   "/resources": {

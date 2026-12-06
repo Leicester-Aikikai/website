@@ -25,6 +25,12 @@ export const club = {
   clothing: 'Wear loose-fitting exercise clothes that cover your knees. Avoid shorts, as practice includes kneeling.',
   instructor: {
     name: 'Antonios Pavlakis',
+    role: 'Chief instructor and founder',
+    bio: [
+      'Antonios, also known as Antonis, began training in 1997 at De Montfort University Aikido Club under Dave Lenton sensei.',
+      'He qualified as a coach in 2009 and became an assistant instructor at DMU before founding Leicester Aikikai in May 2013.',
+      'He received the Fukushidoin teaching title in 2018 and passed his 4th Dan (Yondan) examination in 2023. Fukushidoin is a teaching title; his published profile records authorisation to grade students up to 1st kyu.'
+    ],
     profile: '/instructors/antonis-pavlakis',
     qualification: '4th Dan · Fukushidoin',
     image: '/img/leicester-aikikai-antonios-pavlakis-2016.jpg',
@@ -46,6 +52,11 @@ export const club = {
     { label: 'TikTok', url: 'https://www.tiktok.com/@leicesteraikikai' }
   ]
 }
+
+export const instructors = [
+  club.instructor,
+  { name: 'Michael Smith', role: 'Instructor', bio: ['Biography to follow.'] }
+]
 
 export const navigation = [
   { label: 'Home', path: '/' },
