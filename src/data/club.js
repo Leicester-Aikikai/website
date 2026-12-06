@@ -1,3 +1,5 @@
+export const antoniosTeachingQualifications = 'In 2018, he was awarded the Fukushidoin teaching title. He can now grade his students up to and including 1st kyu. In 2023, he passed his 4th Dan (Yondan) examination.'
+
 // Practical information verified against the existing site and the UKA directory.
 // See docs/website-modernisation.md for sources and unresolved age eligibility.
 export const club = {
@@ -29,7 +31,7 @@ export const club = {
     bio: [
       'Antonios, also known as Antonis, began training in 1997 at De Montfort University Aikido Club under Dave Lenton sensei.',
       'He qualified as a coach in 2009 and became an assistant instructor at DMU before founding Leicester Aikikai in May 2013.',
-      'He received the Fukushidoin teaching title in 2018 and passed his 4th Dan (Yondan) examination in 2023. Fukushidoin is a teaching title; his published profile records authorisation to grade students up to 1st kyu.'
+      antoniosTeachingQualifications
     ],
     profile: '/instructors/antonis-pavlakis',
     qualification: '4th Dan · Fukushidoin',
